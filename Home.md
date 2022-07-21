@@ -1,18 +1,18 @@
 Welcome to the xhemile wiki!
 Day 1
-Introduction to giHhub
-Introduction to web
-Introduction to HTML and CSS
-tutorial HTML and CSS
+Introduction to giHhub,
+Introduction to web,
+Introduction to HTML and CSS,
+tutorial HTML and CSS,
 
 Day 2
-Free code camp
-tutorial abaout programing and algorithm
-Html forms
+Free code camp,
+tutorial abaout programing and algorithm,
+Html forms,
 
 Day 3 
-Introduction to Bootsrap
-Project
+Introduction to Bootsrap,
+Project,
 
 Day 4
 
