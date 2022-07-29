@@ -25,12 +25,11 @@ Day 6
 PHP introduction
 
 Day 7
-PHP tutorials
+PHP tutorials,
 Excersises
 
 Day 8
-PHP form
-Creating a form using PHP
+PHP form,Creating a form using PHP
 
 Day 9
 Project PHP
