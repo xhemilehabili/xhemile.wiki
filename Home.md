@@ -22,8 +22,20 @@ Introduction to  Javascript,
 Free Code Camp, tutorial about Javascript
 
 Day 6
-Introduction to  PHP,
-Tutorial about PHP
+PHP introduction
 
+Day 7
+PHP tutorials
+Excersises
+
+Day 8
+PHP form
+Creating a form using PHP
+
+Day 9
+Project PHP
+
+Day 10
+Database tutorials
 
 
