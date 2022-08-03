@@ -1,4 +1,4 @@
-Welcome to the xhemile wiki!
+
 Day 1
 Introduction to giHhub,
 Introduction to web,
@@ -36,5 +36,11 @@ Project PHP
 
 Day 10
 Database tutorials
+
+Day 11
+
+Day 12
+
+Day 13
 
 
